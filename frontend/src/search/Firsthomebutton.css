@@ -1,0 +1,22 @@
+ /*  .sty{float:right;
+    display:block;
+}
+*/
+.top-right-container {
+    position: absolute;
+    top: 0px;           /* Distance from the top */
+    right: 10px;         /* Distance from the right */
+  }
+  
+  .sty {
+    background-color: #1976d2; /* Optional: Custom button color */
+    color: white;              /* Text color */
+    font-weight: bold;         /* Bold text */
+    border-radius: 8px;        /* Rounded corners */
+    padding: 10px 10px;        /* Button padding */
+  }
+  
+  .sty:hover {
+    background-color: #1565c0; /* Button color on hover */
+  }
+  

@@ -1,0 +1,28 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 2.3fr 1fr; /* Three columns with different widths */
+    /*  grid-template-rows: 100px px 200px;    /* Two rows with different heights - put the row height here*/
+    gap: 0px;                          /* Space between grid items */
+  }
+  
+  .grid-item {
+    background-color: #2e2d2d;
+    padding: 20px;
+    text-align: center;
+   /* border: 1px solid #ddd; */
+  }
+  
+  /* Making an item span multiple columns and rows */
+  .grid-item.span-col {
+    grid-column: span 2; /* Span 2 columns */
+  }
+  
+  .grid-item.span-row {
+    grid-row: span 20;    /* Span 2 rows */
+  }
+
+  .searchbar{
+    width: 26%;
+    height: 40px;
+  }
+  

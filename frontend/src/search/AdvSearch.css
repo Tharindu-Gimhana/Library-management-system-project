@@ -1,0 +1,48 @@
+/*.btn{
+    background-color: #7815c9; 
+    color: white;              
+    font-weight: bold;         
+    border-radius: 8px;        
+    padding: 10px 10px;        
+    float:center;
+    right:10px;
+    top:10px;
+    cursor: pointer;
+
+
+}
+
+.btn:hover {
+    border-color: #cb64ff;
+  }
+
+.txt{
+    font-size:1rem;
+    font-weight:bold;
+    color: #cb64ff;
+}
+
+
+
+.flex-container {
+    display: flex;
+    justify-content: flex-end;
+    width: 200px;
+    background-color: DodgerBlue;
+    flex-direction: column;
+
+  }
+  
+  .flex-container > div {
+    background-color: #f1f1f1;
+    
+    margin: 10px;
+    width: 100px;
+    text-align: center;
+    
+    font-size: 1rem;
+  }
+*/
+
+
+  
